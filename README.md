@@ -1,0 +1,2 @@
+# stremaspoolgaming
+gamingpool.strearms
